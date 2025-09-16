@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Full Stack .NET/1.0.0": {
+        "runtime": {
+          "Full Stack .NET.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Full Stack .NET/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

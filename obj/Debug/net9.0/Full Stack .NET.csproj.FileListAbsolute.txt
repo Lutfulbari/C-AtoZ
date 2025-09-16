@@ -1,0 +1,14 @@
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\bin\Debug\net9.0\Full Stack .NET.exe
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\bin\Debug\net9.0\Full Stack .NET.deps.json
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\bin\Debug\net9.0\Full Stack .NET.runtimeconfig.json
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\bin\Debug\net9.0\Full Stack .NET.dll
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\bin\Debug\net9.0\Full Stack .NET.pdb
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.AssemblyInfoInputs.cache
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.AssemblyInfo.cs
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.csproj.CoreCompileInputs.cache
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.dll
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\refint\Full Stack .NET.dll
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.pdb
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\Full Stack .NET.genruntimeconfig.cache
+C:\Users\MUSA\OneDrive\Desktop\Full Stack .NET\obj\Debug\net9.0\ref\Full Stack .NET.dll
